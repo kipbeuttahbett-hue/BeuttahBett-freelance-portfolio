@@ -20,6 +20,7 @@
 <nav class="nav" aria-label="Main">
   <div class="wrap">
     <a class="me" href="index.html"><span class="avatar"><img src="img/profile-small.jpg" alt=""></span><span><b>Bett Beuttah</b><small>Automation developer</small></span></a>
+    <a class="link" href="index.html" aria-current="page">Home</a>
     <a class="link" href="work.html">Sample work</a>
     <a class="link" href="services.html">Services offered</a>
     <a class="link" href="how-i-work.html">How I work</a>
@@ -42,17 +43,6 @@
       </ul>
     </aside>
     <div class="text">
-      <div class="ghostlog" aria-hidden="true"><ol id="log"><li><time>16:02</time>problem found: wrong field name</li>
-<li><time>16:02</time>fix written to the sheet</li>
-<li><time>17:11</time>review request sent: Amina</li>
-<li><time>17:11</time>review request sent: Cate</li>
-<li><time>17:12</time>reminder sent: Noah</li>
-<li><time>17:12</time>skipped: George, asked 28 days ago</li>
-<li><time>17:12</time>skipped: Kevin, unsubscribed</li>
-<li><time>17:13</time>clicked review link: Amina</li>
-<li><time>17:22</time>weekly summary emailed</li>
-<li><time>17:23</time>invoice INV-1012 not paid, left alone</li>
-<li><time>17:24</time>run finished, nothing missed</li></ol></div>
       <h1>I set up the boring work so it runs on its own.</h1>
       <p class="lead">Copying leads into a CRM, chasing reviews, matching M-Pesa payments, answering the same questions: I connect your tools so these happen automatically, and every step is written down where you can check it.</p>
       <div class="ctas">
@@ -73,13 +63,6 @@
   </div>
 </footer>
 <a class="wa" href="https://wa.me/254725232692?text=Hi%20Bett%2C%20">WhatsApp me</a>
-<script>
-(function(){
-  var items=[].slice.call(document.querySelectorAll('#log li'));
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || location.hash==='#static') return;
-  items.forEach(function(li){li.style.visibility='hidden'});
-  items.forEach(function(li,i){setTimeout(function(){li.style.visibility='visible'},300+i*350)});
-})();
-</script>
+
 </body>
 </html>
