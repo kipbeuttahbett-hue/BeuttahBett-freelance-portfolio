@@ -20,4 +20,6 @@ I'm Bett, an automation developer in Nairobi. I set up the repetitive work in a 
 
 ---
 
-Single HTML page, no build step. Hosted on GitHub Pages.
+Plain HTML and CSS, no build step. Hosted on GitHub Pages.
+
+Pages: home, sample work (with a workflows page and a case study for each project), services offered, how I work.

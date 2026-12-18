@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finding out why an automation broke, in seconds instead of hours | Bett Beuttah</title>
+<meta name="description" content="When an automation breaks, it works out why and writes the fix steps to a sheet within seconds, instead of someone digging through logs.">
+<meta property="og:title" content="Finding out why an automation broke, in seconds instead of hours | Bett Beuttah">
+<meta property="og:description" content="When an automation breaks, it works out why and writes the fix steps to a sheet within seconds, instead of someone digging through logs.">
+<meta property="og:image" content="https://kipbeuttahbett-hue.github.io/beuttahbett-freelance-portfolio/img/debugger-cover.png">
+<meta property="og:url" content="https://kipbeuttahbett-hue.github.io/beuttahbett-freelance-portfolio/error-finder-case-study.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/profile-small.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="me" href="index.html"><span class="avatar"><img src="img/profile-small.jpg" alt=""></span><span><b>Bett Beuttah</b><small>Automation developer</small></span></a>
+    <a class="link" href="work.html" aria-current="page">Sample work</a>
+    <a class="link" href="services.html">Services offered</a>
+    <a class="link" href="how-i-work.html">How I work</a>
+    <a class="btn btn-primary btn-sm" href="https://wa.me/254725232692?text=Hi%20Bett%2C%20I%27d%20like%20a%20free%20workflow%20audit.%20The%20task%20is%3A%20">Book free audit</a>
+  </div>
+</nav>
+<main>
+<article class="post">
+<p class="crumb"><a href="work.html">Sample work</a> / Case study</p>
+<h1>Finding out why an automation broke, in seconds instead of hours</h1>
+<div class="byline"><img src="img/profile-small.jpg" alt=""><div><b>Bett Beuttah</b>18 December 2026, 3 min read</div></div>
+<div class="cover"><img src="img/debugger-cover.png" alt=""></div>
+
+<p>When an automation fails, the error message usually points at the step that crashed, not the step that caused it. Someone then has to dig through the history while customers wait. Some problems never show an error at all.</p>
+<h2>The problem</h2>
+<p>An error like "cannot read properties of null" tells you something was missing, not why. The real cause is often one step earlier, in a field with the wrong name or a setting that's slightly off.</p>
+<h2>What I built</h2>
+<p>A workflow that runs automatically whenever any other workflow fails. It collects what happened, hides passwords and keys, and asks AI to explain the cause, show the evidence and list the steps to fix it. The answer is checked before it's saved; if it doesn't make sense, it's marked "needs a person" instead of guessing. Everything goes into a Google Sheet, and it can also go to WhatsApp, SMS or email.</p>
+<h2>The result</h2>
+<div class="figure"><div><strong>2 of 2</strong><span>problems traced to their real cause</span></div><div><strong>Seconds</strong><span>from failure to fix steps</span></div><div><strong>0</strong><span>passwords sent to the AI</span></div></div>
+<p>I tested it on a lead workflow with planted problems. It found both crashes and their real causes: a field called "e_mail" when the form sent "email", and a 3-second time limit on a service that takes 6 seconds (n8n's own message just said "server offline").</p>
+<p>It couldn't see the third problem, leads quietly disappearing down a dead-end path, because nothing technically failed. That one is fixed by checking every lead and keeping a record, which the repaired workflow now does.</p>
+<h2>What I'd tell any business owner</h2>
+<p>If you find out your automation is broken from an unhappy customer, you need two things: an alert when something fails, and a record of every run. This gives you both.</p>
+<div class="next"><div class="links"><a class="btn btn-blue" href="error-finder.html">See the workflows</a><a class="btn btn-ghost" href="work.html">More sample work</a></div></div>
+<div class="ask"><div><h2>Want something like this for your business?</h2>
+<p>Tell me one task you do by hand every week. I'll reply within a working day.</p></div>
+<div class="ctas"><a class="btn btn-primary" href="https://wa.me/254725232692?text=Hi%20Bett%2C%20I%27d%20like%20a%20free%20workflow%20audit.%20The%20task%20is%3A%20">Book free audit</a><a class="btn btn-ghost" href="mailto:kipbeuttahbett@gmail.com?subject=Automation%20project">Email me</a></div></div>
+</article>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Bett Beuttah, Nairobi, Kenya</span>
+    <span class="social"><a href="https://www.facebook.com/profile.php?id=100084274925005">Facebook</a><span class="sep">|</span><a href="https://www.linkedin.com/in/bett-beuttah-b9777142a/">LinkedIn</a><span class="sep">|</span><a href="https://www.upwork.com/freelancers/~012d5bef2439d7e6ce">Upwork</a><span class="sep">|</span><a href="https://github.com/kipbeuttahbett-hue">GitHub</a></span>
+  </div>
+</footer>
+<a class="wa" href="https://wa.me/254725232692?text=Hi%20Bett%2C%20">WhatsApp me</a>
+
+</body>
+</html>

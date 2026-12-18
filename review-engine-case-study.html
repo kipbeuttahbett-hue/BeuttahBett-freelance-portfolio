@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How a cleaning company could ask every customer for a Google review, without breaking Google's rules | Bett Beuttah</title>
+<meta name="description" content="When an invoice is paid, the customer gets a personal review request. One reminder if they don't click, nobody asked twice, and a Monday summary for the owner.">
+<meta property="og:title" content="How a cleaning company could ask every customer for a Google review, without breaking Google's rules | Bett Beuttah">
+<meta property="og:description" content="When an invoice is paid, the customer gets a personal review request. One reminder if they don't click, nobody asked twice, and a Monday summary for the owner.">
+<meta property="og:image" content="https://kipbeuttahbett-hue.github.io/beuttahbett-freelance-portfolio/img/review-cover.png">
+<meta property="og:url" content="https://kipbeuttahbett-hue.github.io/beuttahbett-freelance-portfolio/review-engine-case-study.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/profile-small.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="me" href="index.html"><span class="avatar"><img src="img/profile-small.jpg" alt=""></span><span><b>Bett Beuttah</b><small>Automation developer</small></span></a>
+    <a class="link" href="work.html" aria-current="page">Sample work</a>
+    <a class="link" href="services.html">Services offered</a>
+    <a class="link" href="how-i-work.html">How I work</a>
+    <a class="btn btn-primary btn-sm" href="https://wa.me/254725232692?text=Hi%20Bett%2C%20I%27d%20like%20a%20free%20workflow%20audit.%20The%20task%20is%3A%20">Book free audit</a>
+  </div>
+</nav>
+<main>
+<article class="post">
+<p class="crumb"><a href="work.html">Sample work</a> / Case study</p>
+<h1>How a cleaning company could ask every customer for a Google review, without breaking Google's rules</h1>
+<div class="byline"><img src="img/profile-small.jpg" alt=""><div><b>Bett Beuttah</b>18 December 2026, 4 min read</div></div>
+<div class="cover"><img src="img/review-cover.png" alt=""></div>
+
+<p>Reviews bring in new customers, but asking for them is easy to forget. This demo is a Nairobi home-cleaning company. Like many small businesses, it asked when someone remembered: some customers were never asked, a few were asked twice, and the tempting shortcut of only asking the happy ones is against Google's rules.</p>
+<h2>The problem</h2>
+<p>The owner wanted three things: every paying customer asked once, in a friendly way; no pestering; and a simple way to see what was happening. Google's policy adds two rules: you must ask everyone the same way, and you can't offer anything in return for a review.</p>
+<h2>What I built</h2>
+<p>Three small automations in n8n, working from the Google Sheet where invoices are kept:</p>
+<ul><li><b>Requests and reminders.</b> Every 15 minutes, newly paid invoices get a review request with one personal line about the service (for example, "we hope the handover went smoothly" after a move-out clean). If they haven't clicked after 5 days, they get one reminder, and that's it.</li>
+<li><b>A click tracker.</b> Clicks are recorded so reminders stop, and unhappy customers can use a private "tell us what went wrong" link instead.</li>
+<li><b>A Monday summary</b> for the owner.</li></ul>
+<p>A safety check blocks any message that mentions stars, discounts or gifts. Nobody is asked again within 6 months, and every skip is written down with its reason.</p>
+<h2>The result</h2>
+<div class="figure"><div><strong>15</strong><span>invoices checked in one run</span></div><div><strong>7 + 2</strong><span>requests and reminders sent</span></div><div><strong>0</strong><span>customers asked twice</span></div></div>
+<p>In the live test, one run handled 15 invoices in about a minute. Seven customers got their first request, two got their one reminder, and four were skipped: three because they'd been asked recently, one because they'd unsubscribed. An unpaid invoice was left alone. Running it again sent nothing new.</p>
+<h2>What I'd tell any business owner</h2>
+<p>The system that asks everyone, every time, beats the owner who remembers to ask the nice ones. It's also the version Google won't penalise.</p>
+<div class="next"><div class="links"><a class="btn btn-blue" href="review-engine.html">See the workflows</a><a class="btn btn-ghost" href="work.html">More sample work</a></div></div>
+<div class="ask"><div><h2>Want something like this for your business?</h2>
+<p>Tell me one task you do by hand every week. I'll reply within a working day.</p></div>
+<div class="ctas"><a class="btn btn-primary" href="https://wa.me/254725232692?text=Hi%20Bett%2C%20I%27d%20like%20a%20free%20workflow%20audit.%20The%20task%20is%3A%20">Book free audit</a><a class="btn btn-ghost" href="mailto:kipbeuttahbett@gmail.com?subject=Automation%20project">Email me</a></div></div>
+</article>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Bett Beuttah, Nairobi, Kenya</span>
+    <span class="social"><a href="https://www.facebook.com/profile.php?id=100084274925005">Facebook</a><span class="sep">|</span><a href="https://www.linkedin.com/in/bett-beuttah-b9777142a/">LinkedIn</a><span class="sep">|</span><a href="https://www.upwork.com/freelancers/~012d5bef2439d7e6ce">Upwork</a><span class="sep">|</span><a href="https://github.com/kipbeuttahbett-hue">GitHub</a></span>
+  </div>
+</footer>
+<a class="wa" href="https://wa.me/254725232692?text=Hi%20Bett%2C%20">WhatsApp me</a>
+
+</body>
+</html>
